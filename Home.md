@@ -23,3 +23,8 @@ Para entrar no prompt do python digitar python:
 Para sair do prompt do python digitar:
 
 `exit()`
+
+***
+`Identação`
+if 5>2:
+   print("cinco é maior que  dois")
