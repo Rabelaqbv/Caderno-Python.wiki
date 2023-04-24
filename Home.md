@@ -14,12 +14,12 @@ Caso não tenha o interpretador Python instalado, faça a instalação, é um pr
 
 Para entrar no prompt de comando do windows devo digitar cmd na barra de pesquisa do windows:
 
-cmd
+`cmd`
 
 Para entrar no prompt do python digitar python:
 
-python
+`python`
 
 Para sair do prompt do python digitar:
 
-exit()
+`exit()`
