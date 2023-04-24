@@ -27,4 +27,4 @@ Para sair do prompt do python digitar:
 ***
 `Identação`
 if 5>2:
-   print("cinco é maior que  dois")
+ *TAB* print("cinco é maior que  dois")
