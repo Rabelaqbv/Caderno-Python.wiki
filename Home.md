@@ -39,4 +39,6 @@ if 5>2:
 
 respostas:https://github.com/Rabelaqbv/Caderno-Python/blob/main/multiplicador.py
 
-2.2
+2.2 -  Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+
+respostas: 
