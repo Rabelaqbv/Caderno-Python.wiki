@@ -30,3 +30,4 @@ if 5>2:
 **TAB** print("cinco é maior que  2")
 
   Dentro dos parenteses em vez de colocar 2 em numero,é so colocar dois por extenso,com isso não a erro
+***
