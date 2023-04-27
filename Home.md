@@ -57,7 +57,7 @@ R:Para instalar, basta descompactar o arquivo para uma pasta de seu computador, 
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R:define e = Character("gigiboia")
 
 3.4 - Como exibir a fala do personagem?
 
