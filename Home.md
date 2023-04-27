@@ -1,3 +1,5 @@
+
+***
 ## Caderno Python
 
 ***
@@ -40,3 +42,23 @@ respostas:https://github.com/Rabelaqbv/Caderno-Python/blob/main/multiplicador.py
 
 2.2 -  Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 respostas:https://github.com/Rabelaqbv/Caderno-Python/blob/main/idadeusuario.py 
+***
+
+## 3 - Exercicios
+Questões:
+
+3.1 - O que é RENPY?
+
+R:
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R:
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
