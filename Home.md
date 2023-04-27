@@ -63,6 +63,7 @@ R:Para instalar, basta descompactar o arquivo para uma pasta de seu computador, 
 3.3 - Qual o comando para criar um novo personagem?
 
 R: `define i = Character('nome')`
+
    `define s = Character('nome')`
 ***
 
