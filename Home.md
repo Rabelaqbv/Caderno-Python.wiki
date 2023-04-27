@@ -49,7 +49,7 @@ Questões:
 
 3.1 - O que é RENPY?
 
-R:
+R:O Ren’Py é, como dito anteriormente, um engine opensource que utiliza a linguagem de Python. Ele contém em si uma biblioteca de códigos já prescritos onde consta-se com uma estrutura base para se desenvolver um jogo do gênero visual novel
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
