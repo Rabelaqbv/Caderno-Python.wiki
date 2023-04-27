@@ -53,14 +53,12 @@ R:O Ren’Py é, como dito anteriormente, um engine opensource que utiliza a lin
 
 ***
 
-***
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY
 
 R:Para instalar, basta descompactar o arquivo para uma pasta de seu computador, e executar o software clicando no executável conforme a versão do seu sistema, e a tela principal do programa já será exibida, permitindo acesso a todas as funcionalidades do programa.O Ren'Py Visual Novel Engine é um motor de jogo open source que facilita a criação de visual novels, uma forma de narrativa mediada pelo computador.
 ***
 
-***
 
 3.3 - Qual o comando para criar um novo personagem?
 
@@ -68,7 +66,6 @@ R:define e = Character("gigiboia")
 
 ***
 
-***
 
 3.4 - Como exibir a fala do personagem?
 
