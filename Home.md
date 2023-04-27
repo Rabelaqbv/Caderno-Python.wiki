@@ -73,4 +73,4 @@ R: `define i = Character('nome')`
 R:È preciso adicionar o personagem vai ser usado o comando:
 `Show`
 
-Adicionar "Character" Define letra(e) e as " no  começo da frase e no final da frase
+Adicionar "Character" define o personagem e na mesma linha escrever dentro de aspas a fala
