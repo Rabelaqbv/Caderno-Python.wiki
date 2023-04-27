@@ -70,4 +70,7 @@ R: `define i = Character('nome')`
 
 3.4 - Como exibir a fala do personagem?
 
-R:Adicionar "Character" Define letra(e) e as " no  começo da frase e no final da frase
+R:È preciso adicionar o personagem vai ser usado o comando:
+`Show`
+
+Adicionar "Character" Define letra(e) e as " no  começo da frase e no final da frase
