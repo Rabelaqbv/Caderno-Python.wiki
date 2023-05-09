@@ -1,3 +1,5 @@
+
+***
 ## ## 
 ***
 
@@ -149,3 +151,22 @@ print (x)
 C= 5 * (x-32) /9
 
 print(C) 
+***
+ ## 5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
+`letrinha=input("Digite uma letra: \n")
+
+if letrinha=="a":
+
+print("Você digitou uma vogal")
+elif letrinha=="e":
+
+print("Vovê digitou uma vogal")
+elif letrinha=="i":
+
+print("Você digitou uma vogal")
+elif letrinha=="o":
+
+print("Você digitou uma vogal")
+else:
+
+print("Você digitou uma consoante")`
