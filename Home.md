@@ -131,3 +131,21 @@ jump marry
 label marry:
 
 "And so, we become a visual novel creating duo.
+***
+## 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
+nome=input("Qual seu nome?")
+
+print("Seja bem vindo", nome)
+
+5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+C = 5 * ((F-32) / 9).
+
+f=input ("Qual a temperatura em °F?")
+
+x=float(f)
+
+print (x)
+
+C= 5 * (x-32) /9
+
+print(C) 
