@@ -139,7 +139,7 @@ nome=input("Qual seu nome?")
 
 print("Seja bem vindo", nome)
 
-5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+## 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 C = 5 * ((F-32) / 9).
 
 f=input ("Qual a temperatura em °F?")
