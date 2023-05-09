@@ -115,24 +115,27 @@ R:Primeiro temos que decidir a pergunta a ser feita, depois disso determinar as 
 s "Sure, but what's a \"visual novel?\""
 menu:
 
-"It's a videogame.":
+`"It's a videogame.":
     jump game
 
 "It's an interactive book.":
-    jump book
+    jump book`
+
 label game:
 
-m "It's a kind of videogame you can play on your computer or a console."
+`m "It's a kind of videogame you can play on your computer or a console."
 
-jump marry
+jump marry`
+
 label book:
 
-m "It's like an interactive book that you can read on a computer or a console."
+`m "It's like an interactive book that you can read on a computer or a console."
 
-jump marry
+jump marry`
+
 label marry:
 
-"And so, we become a visual novel creating duo.
+´"And so, we become a visual novel creating duo.`
 ***
 ## 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
 `nome=input("Qual seu nome?")´
