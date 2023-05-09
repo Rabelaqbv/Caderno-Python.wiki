@@ -1,4 +1,4 @@
-
+## ## 
 ***
 
 ***
@@ -104,3 +104,30 @@ label book:
 label marry:
 
     "And so, we become a visual novel creating duo."
+
+***
+## 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:Primeiro temos que decidir a pergunta a ser feita, depois disso determinar as respostas, uma para sim e outra para não, após isso colocar aas ações a serem feitas depois da decisão tomada. A seguir um exemplo do codigo. menu:
+
+s "Sure, but what's a \"visual novel?\""
+menu:
+
+"It's a videogame.":
+    jump game
+
+"It's an interactive book.":
+    jump book
+label game:
+
+m "It's a kind of videogame you can play on your computer or a console."
+
+jump marry
+label book:
+
+m "It's like an interactive book that you can read on a computer or a console."
+
+jump marry
+label marry:
+
+"And so, we become a visual novel creating duo.
