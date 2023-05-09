@@ -145,9 +145,9 @@ C = 5 * ((F-32) / 9).
 
 `f=input ("Qual a temperatura em °F?")`
 
-`x=float(f)´
+`x=float(f)`
 
-´print (x)´
+`print (x)`
 
 `C= 5 * (x-32) /9`
 
